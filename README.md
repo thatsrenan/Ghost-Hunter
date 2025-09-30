@@ -49,7 +49,8 @@ It is originally a project of the C Formation from Alura, but the improvements (
 
 ## 🚀 Future
 I'm willing to improve this game. Once I improve something, with your help, I'll update this section.
-- [ ] Better encapsulating 
+- [ ] Better encapsulating
+- [ ] Better ghost movement logic
 - [ ] More levels
 - [ ] Difficulties
 - [ ] Maybe better visuals
